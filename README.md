@@ -1,18 +1,20 @@
 # Srikanth Polisetty
 
-Software engineering and applied machine learning | Canberra, Australia
+I'm a computing graduate of the Australian National University, based in Canberra. I work on applied machine learning and computer vision. My current focus is evaluating AI agents that operate desktop software.
 
-I am an Australian National University (ANU) computing graduate with a background in advanced computing, machine learning and computer vision. My interests include building reliable software, practical ML systems and cross-platform applications.
+## Agentic AI: testing what actually happened
 
-## Selected projects
+I asked a desktop agent to calculate **24 × 17** in Windows Calculator. The agent reported **408**. Calculator still showed **0**. The arithmetic was right; the task hadn't passed.
 
-- **[Transformer reproduction in PyTorch](https://github.com/GodOfHammers/attention-is-all-you-need)** — an implementation of the Transformer architecture for English–German translation. The repository contains model code, training and decoding scripts, unit tests and documented evaluation results.
-- **[PlantDis](https://github.com/GodOfHammers/plantdis)** — ANU collaborative plant-disease detection project. My contributions focused on integrating TensorFlow Lite inference into Flutter and improving application functionality.
+My acceptance test is about the application, not the chat reply: identify the intended window, check that it received the input, then read the result back from that same window. If focus changes or the result can't be confirmed, the outcome stays unknown, not successful.
 
-## Technical interests
+I'm exploring how to keep those checks independent of the model that proposes an action. The next test is whether the agent can stop or recover when a different window takes focus. Passing a scripted test alone doesn't establish that it works in unfamiliar apps.
 
-Python, PyTorch, computer vision, Flutter, JavaScript, Node.js, SQL and software testing.
+## Public ML projects
 
-## Professional profile
+- **[Transformer reproduction in PyTorch](https://github.com/GodOfHammers/attention-is-all-you-need)**: an English–German translation model with training and decoding scripts, unit tests and evaluation notes.
+- **[PlantDis](https://github.com/GodOfHammers/plantdis)**: an ANU team project for plant-disease detection. I worked on TensorFlow Lite inference in Flutter, including parsing model outputs and repairing browser camera capture.
 
-[LinkedIn — Srikanth Polisetty](https://au.linkedin.com/in/srikanthp12)
+**Tools:** Python, PyTorch, Flutter, JavaScript, Node.js and SQL.
+
+[LinkedIn](https://au.linkedin.com/in/srikanthp12)
